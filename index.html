@@ -275,10 +275,9 @@ header.site-header nav {
 .exp-role { font-size: 15px; font-weight: 500; }
 .exp-company { font-size: 14px; color: var(--ink2); }
 .exp-period { font-size: 13px; color: var(--ink3); text-align: right; }
-.exp-desc {
-  margin-top: 24px; font-size: 14px; color: var(--ink3);
-  max-width: 680px; line-height: 1.75;
-  padding: 20px 24px; background: var(--bg2); border-radius: var(--r);
+.exp-detail {
+  grid-column: 1 / -1; font-size: 13.5px; color: var(--ink3);
+  line-height: 1.7; max-width: 760px;
 }
 
 /* ── EDUCATION ── */
@@ -757,13 +756,23 @@ footer.wordmark-footer {
   <h2 class="section-title">Where I've put my skills to work</h2>
   <div class="exp-list">
     <div class="exp-row">
-      <span class="exp-role">AI Trainer &amp; Data Annotator</span>
-      <span class="exp-company">Outlier AI — Remote</span>
-      <span class="exp-period">Dec 2024 – Jul 2025</span>
+      <span class="exp-role">Mobile Application Developer</span>
+      <span class="exp-company">Erciyes University — Part-time</span>
+      <span class="exp-period">Dec 2026 – Present</span>
+      <span class="exp-detail">IT Department (Bilgi İşlem Daire Başkanlığı) · Kayseri, Türkiye · On-site</span>
     </div>
-  </div>
-  <div class="exp-desc">
-    Evaluated LLM outputs for code generation and debugging tasks, applied RLHF preference ranking across Python, JavaScript, Mathematics and Physics domains, and systematically annotated AI-generated responses against functionality, readability, and security criteria.
+    <div class="exp-row">
+      <span class="exp-role">Web &amp; Mobile Intern</span>
+      <span class="exp-company">Erciyes University — Internship</span>
+      <span class="exp-period">Jul 2026 – Aug 2026</span>
+      <span class="exp-detail">IT Department (Bilgi İşlem Daire Başkanlığı) · Kayseri, Türkiye · Flutter, Figma</span>
+    </div>
+    <div class="exp-row">
+      <span class="exp-role">Contributor — AI Training</span>
+      <span class="exp-company">Outlier — Part-time, Remote</span>
+      <span class="exp-period">Dec 2024 – Jul 2025</span>
+      <span class="exp-detail">Freelance contributor helping train AI models: reviewed prompts, evaluated LLM responses for code generation and debugging, applied RLHF preference ranking across Python, JavaScript, Mathematics and Physics, and wrote improved reference answers where needed.</span>
+    </div>
   </div>
 </div>
 
